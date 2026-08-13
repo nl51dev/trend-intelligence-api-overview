@@ -8,7 +8,7 @@ The long-term goal is to build a system that can analyze public discussions at t
 
 The current implementation uses YouTube as its first public data source.
 
-Reddit is being considered as the second public data source, if access to an API key is allowed.
+Reddit is being considered as the second public data source, pending approval for API access.
 
 ## Planned Reddit Use
 
@@ -37,12 +37,12 @@ The project would not:
 - attempt to identify the same person across platforms
 - use Reddit data to train or fine-tune an AI model
 
-A fixed pretrained model I made will be used for semantic similarity and topic clustering.
+A fixed pretrained embedding model may be used for semantic similarity and topic clustering.
 
 The production source code is maintained separately in a private repository.
 
 ## Project Status
 
-This is currently an independently developed, non-commercial undergraduate project. 
-Also, I'd love to intern at Reddit btw.
+Built as an independent undergraduate non-commercial project. Also, Reddit, if you're hiring interns, I wouldn't complain.
+
 Any future commercial use involving Reddit data would be pursued only after obtaining the appropriate approval from Reddit.
