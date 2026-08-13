@@ -39,10 +39,12 @@ The project would not:
 
 A fixed pretrained embedding model may be used for semantic similarity and topic clustering.
 
-The production source code is maintained separately in a private repository.
+The full source code is maintained separately in a private repository.
 
 ## Project Status
 
-Built as an independent undergraduate non-commercial project. Also, Reddit, if you're hiring interns, I wouldn't complain.
+Built as an independent undergraduate non-commercial project.
+
+Also, Reddit, if you're hiring interns, I wouldn't complain.
 
 Any future commercial use involving Reddit data would be pursued only after obtaining the appropriate approval from Reddit.
